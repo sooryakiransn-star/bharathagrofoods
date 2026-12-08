@@ -1,0 +1,309 @@
+/*
+    Colour palette for Bharath Agro Foods
+    Main colour (green):        #2E6B34
+    Dark green (navbar/footer): #1F4D24
+    Accent colour (gold):       #E0A526
+    Light gold (hover):         #F2C14E
+    Neutral background (cream): #FAF6EC
+    Card background (white):    #FFFFFF
+    Text colour (dark grey):    #222222
+    Border colour (sand):       #D9D2BE
+*/
+
+/* ---------- Base styles (mobile first) ---------- */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #FAF6EC;
+}
+
+h1, h2, h3 {
+    font-family: "Merriweather", Georgia, "Times New Roman", serif;
+}
+
+h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin: 0 0 16px 0;
+}
+
+h2 {
+    font-size: 24px;
+    margin: 0 0 16px 0;
+}
+
+h3 {
+    font-size: 20px;
+    margin: 0 0 10px 0;
+}
+
+/* Keeps lines about 40 to 60 characters long */
+p {
+    max-width: 540px;
+    margin: 0 0 16px 0;
+}
+
+a {
+    color: #2E6B34;
+}
+
+::selection {
+    background-color: #E0A526;
+    color: #1B1B1B;
+}
+
+/* Keeps the page content centred, up to 1100px wide */
+.centralbox {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+    background-color: #1F4D24;
+    position: sticky;
+    top: 0;
+}
+
+.navbarinner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    color: #FFFFFF;
+    font-family: "Merriweather", Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 14px 0;
+}
+
+.menubutton {
+    background-color: #E0A526;
+    color: #1B1B1B;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 18px;
+}
+
+/* On small screens the links are hidden until the menu button is clicked */
+.navlinks {
+    display: none;
+    width: 100%;
+}
+
+.navlinks.open {
+    display: block;
+}
+
+.navlinks ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navlinks li a {
+    display: block;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 14px 0;
+    border-bottom: 3px solid #1F4D24;
+}
+
+.navlinks li a:hover {
+    color: #E0A526;
+}
+
+/* The link of the current page */
+.navlinks li a.active {
+    color: #E0A526;
+    font-weight: bold;
+    border-bottom: 3px solid #E0A526;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    background-color: #2E6B34;
+    color: #FFFFFF;
+    padding: 50px 0;
+}
+
+.hero p {
+    font-size: 24px;
+}
+
+/* ---------- Buttons ---------- */
+.button {
+    display: inline-block;
+    background-color: #E0A526;
+    color: #1B1B1B;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 14px 28px;
+    border: 2px solid #E0A526;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background-color: #F2C14E;
+    border-color: #F2C14E;
+}
+
+.button:active {
+    background-color: #C48E15;
+}
+
+.darkbutton {
+    background-color: #1F4D24;
+    color: #FFFFFF;
+    border-color: #1F4D24;
+}
+
+.darkbutton:hover {
+    background-color: #2E6B34;
+    border-color: #2E6B34;
+}
+
+/* The call button stays on the screen while scrolling */
+.callbutton {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+}
+
+/* ---------- Sections ---------- */
+.section {
+    padding: 40px 0;
+}
+
+.lightsection {
+    background-color: #FFFFFF;
+}
+
+.goldsection {
+    background-color: #E0A526;
+}
+
+/* ---------- Cards ---------- */
+.cardgrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border: 2px solid #D9D2BE;
+    padding: 20px;
+}
+
+.card:hover {
+    background-color: #F3F8F1;
+    border-color: #2E6B34;
+}
+
+/* Grey box shown where a photo will be added later */
+.imageplaceholder {
+    background-color: #EFE9D6;
+    border: 2px dashed #D9D2BE;
+    padding: 40px 10px;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+/* ---------- Form ---------- */
+.formrow {
+    margin-bottom: 16px;
+}
+
+.formlabel {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.textfield {
+    display: block;
+    width: 85%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #D9D2BE;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    background-color: #1F4D24;
+    color: #FFFFFF;
+    padding: 30px 0 90px 0;
+}
+
+.footer a {
+    color: #F2C14E;
+}
+
+.footer p {
+    max-width: none;
+    margin: 0 0 8px 0;
+}
+
+/* ---------- Tablet screens (768px and wider) ---------- */
+@media (min-width: 768px) {
+    .menubutton {
+        display: none;
+    }
+
+    .navlinks,
+    .navlinks.open {
+        display: block;
+        width: auto;
+    }
+
+    .navlinks ul {
+        display: flex;
+    }
+
+    .navlinks li a {
+        padding: 20px 16px;
+    }
+
+    .brand {
+        font-size: 20px;
+    }
+
+    .twocolumns {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .threecolumns {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+}
+
+/* ---------- Desktop screens (1200px and wider) ---------- */
+@media (min-width: 1200px) {
+    h1 {
+        font-size: 46px;
+    }
+
+    .footer {
+        padding-bottom: 40px;
+    }
+}

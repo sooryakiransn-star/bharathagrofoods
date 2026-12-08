@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharath Agro Foods | Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="centralbox navbarinner">
+            <a class="brand" href="index.html">BHARATH AGRO FOODS</a>
+            <button type="button" class="menubutton" id="menubutton">Menu</button>
+            <nav class="navlinks" id="navlinks">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a class="active" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="centralbox">
+                <h1>Contact Us</h1>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="centralbox">
+                <div class="cardgrid twocolumns">
+
+                    <!-- Contact details -->
+                    <div class="card">
+                        <h2>Our Details</h2>
+                        <p>Phone: <a href="tel:7012967866">7012967866</a></p>
+                        <p>Email: <a href="mailto:prabhathapushpan@gmail.com">prabhathapushpan@gmail.com</a></p>
+                        <p>Address: South Chittoor [TO REPLACE] (add the full address)</p>
+                        <p>Hours: Monday to Saturday, 9 to 5</p>
+                    </div>
+
+                    <!-- Enquiry form -->
+                    <div class="card">
+                        <h2>Send an Enquiry</h2>
+                        <form action="mailto:prabhathapushpan@gmail.com" method="post" enctype="text/plain">
+                            <div class="formrow">
+                                <label class="formlabel" for="name">Your name</label>
+                                <input class="textfield" type="text" id="name" name="name" required minlength="2" maxlength="50">
+                            </div>
+                            <div class="formrow">
+                                <label class="formlabel" for="shopname">Shop name</label>
+                                <input class="textfield" type="text" id="shopname" name="shopname" required maxlength="60">
+                            </div>
+                            <div class="formrow">
+                                <label class="formlabel" for="phone">Phone number</label>
+                                <input class="textfield" type="text" id="phone" name="phone" required minlength="10" maxlength="15">
+                            </div>
+                            <div class="formrow">
+                                <label class="formlabel" for="email">Email</label>
+                                <input class="textfield" type="email" id="email" name="email" required>
+                            </div>
+                            <div class="formrow">
+                                <p class="formlabel">Rice variety</p>
+                                <input type="radio" id="basmati" name="variety" value="Basmati" required>
+                                <label for="basmati">Basmati</label>
+                                <input type="radio" id="kolam" name="variety" value="Kolam">
+                                <label for="kolam">Kolam</label>
+                            </div>
+                            <div class="formrow">
+                                <label class="formlabel" for="message">Message</label>
+                                <input class="textfield" type="text" id="message" name="message" maxlength="200">
+                            </div>
+                            <button type="submit" class="button">Send Enquiry</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="centralbox">
+            <p>Bharath Agro Foods, South Chittoor</p>
+            <p>Phone: <a href="tel:7012967866">7012967866</a></p>
+            <p>Email: <a href="mailto:prabhathapushpan@gmail.com">prabhathapushpan@gmail.com</a></p>
+            <p>Open Monday to Saturday, 9 to 5</p>
+            <p>Social links: [TO REPLACE]</p>
+        </div>
+    </footer>
+
+    <!-- Sticky call button -->
+    <a class="button callbutton" href="tel:7012967866">Call Us</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
